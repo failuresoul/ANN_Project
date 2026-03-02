@@ -1,8 +1,6 @@
-tensorboard
-scikeras
 streamlit>=1.30.0
 tensorflow==2.20.0
-protobuf<5
+scikeras==0.13.0
 scikit-learn
 numpy
 pandas
